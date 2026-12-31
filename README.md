@@ -22,16 +22,16 @@
 <br/>
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=cristian038&show_icons=true&theme=radical&bg_color=061226&hide_border=true&title_color=00F5FF&icon_color=FF0055&text_color=FFFFFF" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristian038&layout=compact&theme=radical&bg_color=061226&hide_border=true&title_color=00F5FF&text_color=FFFFFF" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=crisitian038&show_icons=true&theme=radical&bg_color=061226&hide_border=true&title_color=00F5FF&icon_color=FF0055&text_color=FFFFFF" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crisitian038&layout=compact&theme=radical&bg_color=061226&hide_border=true&title_color=00F5FF&text_color=FFFFFF" />
 </div>
 
 <br/>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cristian038/cristian038/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/cristian038/cristian038/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/crisitian038/crisitian038/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/crisitian038/crisitian038/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
 
